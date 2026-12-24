@@ -1,8 +1,0 @@
-{
-  "name": "AI Tool Hunter",
-  "short_name": "Tool Hunter",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#090b16",
-  "theme_color": "#090b16"
-}
